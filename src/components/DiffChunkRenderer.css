@@ -1,0 +1,99 @@
+.diff-chunk {
+  margin: 12px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.chunk-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chunk-type {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.diff-chunk-insert .chunk-type {
+  color: #2e7d32;
+}
+
+.diff-chunk-delete .chunk-type {
+  color: #c62828;
+}
+
+.diff-chunk-modify .chunk-type {
+  color: #f57c00;
+}
+
+.chunk-info {
+  color: #666;
+  font-weight: normal;
+}
+
+.chunk-content {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.diff-line {
+  display: flex;
+  align-items: center;
+  padding: 2px 0;
+  transition: background-color 0.2s;
+}
+
+.diff-line:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.line-number {
+  display: inline-block;
+  width: 50px;
+  padding: 0 12px;
+  text-align: right;
+  color: #999;
+  user-select: none;
+  flex-shrink: 0;
+  border-right: 1px solid #e0e0e0;
+}
+
+.line-content {
+  padding: 0 12px;
+  flex: 1;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.diff-line-insert {
+  background-color: #e8f5e9;
+}
+
+.diff-line-insert .line-content {
+  color: #1b5e20;
+}
+
+.diff-line-delete {
+  background-color: #ffebee;
+}
+
+.diff-line-delete .line-content {
+  color: #b71c1c;
+}
+
+.diff-line-modify {
+  background-color: #fff3e0;
+}
+
+.diff-line-modify .line-content {
+  color: #e65100;
+}
